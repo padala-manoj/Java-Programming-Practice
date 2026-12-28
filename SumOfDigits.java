@@ -1,7 +1,7 @@
 //java program to find sum of digits of a number
 //date: 2024-06-05
 //day: 01
-//time: 11:30 AM
+//time: 11:40 AM
 import java.util.*;
 public class SumOfDigits {
     public static void main(String args[]){
